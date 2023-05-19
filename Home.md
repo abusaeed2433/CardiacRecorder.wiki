@@ -19,27 +19,7 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 <img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/not_yet_done.png" height="800px" alt="UML">
 
 # Important Links
-<head>
-<style>
-    /* Base button styles */
-    .custom-button {
-      padding: 10px 20px;
-      border: none;
-      border-radius: 4px;
-      font-size: 16px;
-      cursor: pointer;
-    }
+* [Google](https://www.google.com/)
+* [Aoogle](https://www.google.com/)
+* [Boogle](https://www.google.com/)
 
-    /* Light mode button styles */
-    .custom-button.light {
-      background-color: #f2f2f2;
-      color: #333333;
-    }
-
-    /* Dark mode button styles */
-    .custom-button.dark {
-      background-color: #333333;
-      color: #f2f2f2;
-    }
-  </style>
-</head>
