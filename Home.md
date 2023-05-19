@@ -20,7 +20,7 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 
 # Important Links
 * [Task distribution](https://github.com/users/abusaeed2433/projects/5)
-* [JavaDoc](https://github.com/users/abusaeed2433/projects/5)
+* [JavaDoc](https://abusaeed2433.github.io/CardiacRecorderDoc/allclasses-index.html)
 
 # Videos
 * [App Demo](https://youtu.be/Mr0b0VJfzeQ)
