@@ -23,5 +23,6 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 * [JavaDoc](https://github.com/users/abusaeed2433/projects/5)
 
 # Videos
-## App Demo
-[![AppVideo](https://img.youtube.com/vi/Mr0b0VJfzeQ/0.jpg)](https://youtu.be/Mr0b0VJfzeQ)
+* [App Demo](https://youtu.be/Mr0b0VJfzeQ)
+* [UI Testing](https://www.youtube.com/watch?v=in4plqDNuhU)
+* [Continuous Integration](https://www.youtube.com/watch?v=xLWDOLhTH38)
