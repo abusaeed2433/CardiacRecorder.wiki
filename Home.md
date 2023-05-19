@@ -19,7 +19,6 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 <img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/not_yet_done.png" height="800px" alt="UML">
 
 # Important Links
-* [Google](https://www.google.com/)
-* [Aoogle](https://www.google.com/)
-* [Boogle](https://www.google.com/)
+* [Task distribution](https://github.com/users/abusaeed2433/projects/5)
+* [JavaDoc](https://github.com/users/abusaeed2433/projects/5)
 
