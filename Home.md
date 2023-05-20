@@ -18,8 +18,66 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 ## UML Diagram
 <img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/not_yet_done.png" height="800px" alt="UML">
 
+# App Screenshots
+<table width="100%" border="1">
+<tr>
+
+<td width="9%"></td>
+<td border="1">
+<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/1_splash_screen.jpg">
+<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/1_splash_screen.jpg" />
+</a>
+</td>
+
+<td width="9%"></td>
+<td border="1">
+<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/2_homepage.jpg">
+<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/2_homepage.jpg" />
+</a>
+</td>
+
+<td width="9%"></td>
+<td border="1">
+<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/3_homepage_with_option.jpg">
+<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/3_homepage_with_option.jpg" />
+</a>
+</td>
+
+<td width="9%"></td>
+</tr>
+
+<tr height="20px"><tr>
+
+<tr> 
+<td width="9%"></td>
+
+<td border="1"> 
+<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/4_add_data.jpg">
+<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/4_add_data.jpg" />
+</a>
+
+<td width="9%"></td>
+</td>
+<td border="1">
+<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/5_edit_data.jpg">
+<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/5_edit_data.jpg" />
+</a>
+</td>
+
+<td width="9%"></td>
+<td border="1">
+<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/6_show_data.jpg">
+<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/6_show_data.jpg" />
+</a>
+</td>
+<td width="9%"></td>
+
+</tr>
+
+</table>
+
 # Important Links
-* [Task distribution](https://github.com/users/abusaeed2433/projects/5)
+* [Task distribution](https://github.com/users/NaimurRahmanRS/projects/2)
 * [JavaDoc](https://abusaeed2433.github.io/CardiacRecorderDoc/allclasses-index.html)
 
 # Videos
