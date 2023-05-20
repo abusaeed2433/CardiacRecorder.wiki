@@ -16,56 +16,51 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 # App Screenshots
 <table width="100%" border="1">
 <tr>
-
-<td width="9%"></td>
-<td border="1">
+<td width"16%"></td>
+<td border="1" width="22%">
 <a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/1_splash_screen.jpg">
 <img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/1_splash_screen.jpg" />
 </a>
 </td>
 
-<td width="9%"></td>
-<td border="1">
+<td border="1" width="22%">
 <a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/2_homepage.jpeg">
 <img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/2_homepage.jpeg" />
 </a>
 </td>
 
-<td width="9%"></td>
-<td border="1">
+<td border="1" width="22%">
 <a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/3_homepage_with_option.jpeg">
 <img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/3_homepage_with_option.jpeg" />
 </a>
 </td>
+<td width"16%"></td>
 
-<td width="9%"></td>
 </tr>
 
 <tr height="20px"><tr>
 
 <tr> 
-<td width="9%"></td>
 
-<td border="1"> 
+<td width"16%"></td>
+<td border="1" width="22%">
 <a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/4_add_data.jpeg">
 <img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/4_add_data.jpeg" />
 </a>
 
-<td width="9%"></td>
 </td>
-<td border="1">
+<td border="1" width="22%">
 <a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/5_edit_data.jpeg">
 <img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/5_edit_data.jpeg" />
 </a>
 </td>
 
-<td width="9%"></td>
-<td border="1">
+<td border="1" width="22%">
 <a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/6_show_data.jpeg">
 <img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/6_show_data.jpeg" />
 </a>
 </td>
-<td width="9%"></td>
+<td width"16%"></td>
 
 </tr>
 
