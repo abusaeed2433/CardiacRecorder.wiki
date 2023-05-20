@@ -24,8 +24,8 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 
 <td width="9%"></td>
 <td border="1">
-<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/1_splash_screen.jpeg">
-<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/1_splash_screen.jpeg" />
+<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/1_splash_screen.jpg">
+<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/1_splash_screen.jpg" />
 </a>
 </td>
 
