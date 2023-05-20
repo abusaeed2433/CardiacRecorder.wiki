@@ -24,22 +24,22 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 
 <td width="9%"></td>
 <td border="1">
-<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/1_splash_screen.jpg">
-<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/1_splash_screen.jpg" />
+<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/1_splash_screen.jpeg">
+<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/1_splash_screen.jpeg" />
 </a>
 </td>
 
 <td width="9%"></td>
 <td border="1">
-<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/2_homepage.jpg">
-<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/2_homepage.jpg" />
+<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/2_homepage.jpeg">
+<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/2_homepage.jpeg" />
 </a>
 </td>
 
 <td width="9%"></td>
 <td border="1">
-<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/3_homepage_with_option.jpg">
-<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/3_homepage_with_option.jpg" />
+<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/3_homepage_with_option.jpeg">
+<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/3_homepage_with_option.jpeg" />
 </a>
 </td>
 
@@ -52,22 +52,22 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 <td width="9%"></td>
 
 <td border="1"> 
-<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/4_add_data.jpg">
-<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/4_add_data.jpg" />
+<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/4_add_data.jpeg">
+<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/4_add_data.jpeg" />
 </a>
 
 <td width="9%"></td>
 </td>
 <td border="1">
-<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/5_edit_data.jpg">
-<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/5_edit_data.jpg" />
+<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/5_edit_data.jpeg">
+<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/5_edit_data.jpeg" />
 </a>
 </td>
 
 <td width="9%"></td>
 <td border="1">
-<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/6_show_data.jpg">
-<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/6_show_data.jpg" />
+<a href="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/6_show_data.jpeg">
+<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/ss/6_show_data.jpeg" />
 </a>
 </td>
 <td width="9%"></td>
