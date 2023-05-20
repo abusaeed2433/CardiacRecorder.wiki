@@ -12,11 +12,6 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
  <tr> <td><a href="https://github.com/NaimurRahmanRS">Naimur</a></td> <td><a href="https://github.com/abusaeed2433">Saeed</a></td> </tr>
 </table>
 
-## MockUp Design
-<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/mockup.png" height="800px" alt="MockUp">
-
-## UML Diagram
-<img src="https://raw.githubusercontent.com/NaimurRahmanRS/CardiacRecorder/master/GitHub/Images/not_yet_done.png" height="800px" alt="UML">
 
 # App Screenshots
 <table width="100%" border="1">
