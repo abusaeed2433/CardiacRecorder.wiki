@@ -72,5 +72,4 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 
 # Videos
 * [App Demo](https://youtu.be/Mr0b0VJfzeQ)
-* [UI Testing](https://www.youtube.com/watch?v=in4plqDNuhU)
-* [Continuous Integration](https://www.youtube.com/watch?v=xLWDOLhTH38)
+* [UNIT, UI and CI](https://youtu.be/hafpsMq83fM)
