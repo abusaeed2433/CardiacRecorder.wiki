@@ -27,6 +27,12 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 <li>Continuous integration using Travis CI with GitHub</li>
 <li>Splash screen</li>
 
+### Special Features
+<li>Data Filter</li>
+<li>Online and Offline Database Implementation</li>
+<li>Dynamic Motion Splash Screen</li>
+
+
 # App Screenshots
 <table width="100%" border="1">
 <tr>
