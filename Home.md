@@ -17,19 +17,21 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 
 ## Features
 ### Requied Features
-<li>Interactive application using Android and Java</li>
-<li>Unified Modeling Language (UML) diagram</li>
-<li>UI design mockup</li>
-<li>Collaboratively work using git and GitHub</li>
-<li>Documentation using Javadoc and hosting using github.io</li>
-<li>Documentation and user guide using README file and GitHub Wiki</li>
-<li>Unit tests and intent tests</li>
-<li>Continuous integration using Travis CI with GitHub</li>
-<li>Splash screen</li>
+<li>Interactive Application Using Android & Java</li>
+<li>Unified Modeling Language (UML) Diagram</li>
+<li>UI Design Mockup</li>
+<li>Collaborative Work Using Git & GitHub</li>
+<li>Documentation Using Javadoc & Hosting Using Github.io</li>
+<li>Documentation & User Guide Using README File & GitHub Wiki</li>
+<li>Unit Tests & Intent Tests</li>
+<li>Continuous Integration Using Travis CI with GitHub</li>
+<li>Splash Screen</li>
 
 ### Special Features
-<li>Data Filter</li>
+<li>Data Filter with Sys Pressure, Dys Pressure & Heart Rate Conditions</li>
+<li>Sorting by Sys Pressure, Dys Pressure & Heart Rate</li>
 <li>Online and Offline Database Implementation</li>
+<li>Login Using Only OTP with No Password Needed</li>
 <li>Dynamic Motion Splash Screen</li>
 
 
