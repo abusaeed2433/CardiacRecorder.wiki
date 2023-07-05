@@ -15,6 +15,17 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 
 </table>
 
+# Features
+### Requied Features
+<li>Interactive application using Android and Java</li>
+<li>Unified Modeling Language (UML) diagram</li>
+<li>UI design mockup</li>
+<li>Collaboratively work using git and GitHub</li>
+<li>Documentation using Javadoc and hosting using github.io</li>
+<li>Documentation and user guide using README file and GitHub Wiki</li>
+<li>Unit tests and intent tests</li>
+<li>Continuous integration using Travis CI with GitHub</li>
+<li>Splash screen</li>
 
 # App Screenshots
 <table width="100%" border="1">
