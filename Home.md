@@ -4,8 +4,8 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 ## Author
 <table>
  <tr>
-  <td><img src = 'https://avatars.githubusercontent.com/u/126154069?s=120&v=4' width = '120px' height = '120px'> </td>
-  <td><img src = 'https://avatars.githubusercontent.com/u/67331796?s=120&v=4' width = '120px' height = '120px'> </td>
+  <td><img src = 'https://i.postimg.cc/2jPz8Bgr/343074924-275396268159476-8485913513704409368-n.jpg' width = '400px' height = '400px'> </td>
+  <td><img src = 'https://i.postimg.cc/hPzf2nRP/Whats-App-Image-2023-07-05-at-19-29-36.jpg' width = '400px' height = '400px'> </td>
  </tr>
  <tr> <td>Naimur Rahman</td> <td>Md Abu Saeed</td> </tr>
  <tr> <td>1907031</td> <td>1907057</td> </tr>
