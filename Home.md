@@ -8,10 +8,10 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
   <td><img src = 'https://i.postimg.cc/hPzf2nRP/Whats-App-Image-2023-07-05-at-19-29-36.jpg' width = '400px' height = '400px'> </td>
  </tr>
  <tr> <td>Naimur Rahman</td> <td>Md Abu Saeed</td> </tr>
- <tr> <td>Roll: 1907031</td> <td>Roll: 1907057</td> </tr>
- <tr> <td>Github: <a href="https://github.com/NaimurRahmanRS">Naimur</a></td> <td>Github: <a href="https://github.com/abusaeed2433">Saeed</a></td> </tr>
-<tr> <td>Facebook: <a href="https://www.facebook.com/naimur.rahman.rs">Naimur</a></td> <td>Facebook: <a href="https://www.facebook.com/mdabu.saeed.35912">Saeed</a></td> </tr>
-<tr> <td>LinkedIn: <a href="https://www.linkedin.com/in/naimur-rahman-rs/">Naimur</a></td> <td>LinkedIn: <a href="https://www.linkedin.com/in/md-abu-saeed-728a51206/">Saeed</a></td> </tr>
+ <tr> <td>Roll - 1907031</td> <td>Roll - 1907057</td> </tr>
+ <tr> <td>Github - <a href="https://github.com/NaimurRahmanRS">Naimur Rahman</a></td> <td>Github - <a href="https://github.com/abusaeed2433">Md Abu Saeed</a></td> </tr>
+<tr> <td>Facebook - <a href="https://www.facebook.com/naimur.rahman.rs">Naimur Rahman</a></td> <td>Facebook - <a href="https://www.facebook.com/mdabu.saeed.35912">Md Abu Saeed</a></td> </tr>
+<tr> <td>LinkedIn - <a href="https://www.linkedin.com/in/naimur-rahman-rs/">Naimur Rahman</a></td> <td>LinkedIn - <a href="https://www.linkedin.com/in/md-abu-saeed-728a51206/">Md Abu Saeed</a></td> </tr>
 
 </table>
 
