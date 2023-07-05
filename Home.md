@@ -95,5 +95,5 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 * [UML](https://raw.githubusercontent.com/abusaeed2433/CardiacRecorder/master/GitHub/Images/CardiacRecorderUML.png?token=GHSAT0AAAAAACEKBWHVYHVEFXSYZ7AOON4OZFFUOAQ)
 
 ## Videos
-* [App Demo](https://youtu.be/G35gwVZcSEI)
+* [App Demo](https://youtu.be/oWiZKaMu0-8)
 * [UNIT, UI and CI](https://youtu.be/hafpsMq83fM)
