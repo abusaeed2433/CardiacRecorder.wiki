@@ -16,7 +16,7 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 </table>
 
 ## Features
-### Requied Features
+### Required Features
 <li>Interactive Application Using Android & Java</li>
 <li>Unified Modeling Language (UML) Diagram</li>
 <li>UI Design Mockup</li>
