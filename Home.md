@@ -15,7 +15,7 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 
 </table>
 
-# Features
+## Features
 ### Requied Features
 <li>Interactive application using Android and Java</li>
 <li>Unified Modeling Language (UML) diagram</li>
@@ -33,7 +33,7 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 <li>Dynamic Motion Splash Screen</li>
 
 
-# App Screenshots
+## App Screenshots
 <table width="100%" border="1">
 <tr>
 <td width"16%"></td>
@@ -86,10 +86,10 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 
 </table>
 
-# Important Links
+## Important Links
 * [Task distribution](https://github.com/users/NaimurRahmanRS/projects/2)
 * [JavaDoc](https://abusaeed2433.github.io/CardiacRecorderDoc/index.html)
 
-# Videos
+## Videos
 * [App Demo](https://youtu.be/Mr0b0VJfzeQ)
 * [UNIT, UI and CI](https://youtu.be/hafpsMq83fM)
