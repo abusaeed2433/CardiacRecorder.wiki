@@ -28,7 +28,7 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 <li>Splash Screen</li>
 
 ### Special Features
-<li>Data Filter with Sys Pressure, Dys Pressure & Heart Rate Conditions</li>
+<li>Data Filter with Date, Sys Pressure, Dys Pressure & Heart Rate Conditions</li>
 <li>Sorting by Sys Pressure, Dys Pressure & Heart Rate</li>
 <li>Online and Offline Database Implementation</li>
 <li>Login Using Only OTP with No Extra Password Requirement</li>
