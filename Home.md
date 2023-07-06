@@ -46,14 +46,14 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 </td>
 
 <td border="1" width="22%">
-<a href="https://i.postimg.cc/3JKyCNCb/otp.jpg">
-<img src="https://i.postimg.cc/3JKyCNCb/otp.jpg" />
+<a href="https://i.postimg.cc/VvvRdg6X/login.jpg">
+<img src="https://i.postimg.cc/VvvRdg6X/login.jpg" />
 </a>
 </td>
 
 <td border="1" width="22%">
-<a href="https://i.postimg.cc/VvvRdg6X/login.jpg">
-<img src="https://i.postimg.cc/VvvRdg6X/login.jpg" />
+<a href="https://i.postimg.cc/3JKyCNCb/otp.jpg">
+<img src="https://i.postimg.cc/3JKyCNCb/otp.jpg" />
 </a>
 </td>
 
