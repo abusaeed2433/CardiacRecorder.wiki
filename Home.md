@@ -38,7 +38,7 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 ## App Screenshots
 <table width="100%" border="1">
 <tr>
-<td width"16%"></td>
+<td width"5%"></td>
 <td border="1" width="22%">
 <a href="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/1_splash_screen.jpg">
 <img src="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/1_splash_screen.jpg" />
@@ -46,17 +46,26 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 </td>
 
 <td border="1" width="22%">
+<a href="https://i.postimg.cc/3JKyCNCb/otp.jpg">
+<img src="https://i.postimg.cc/3JKyCNCb/otp.jpg" />
+</a>
+</td>
+
+<td border="1" width="22%">
+<a href="https://i.postimg.cc/VvvRdg6X/login.jpg">
+<img src="https://i.postimg.cc/VvvRdg6X/login.jpg" />
+</a>
+</td>
+
+
+<td border="1" width="22%">
 <a href="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/2_homepage.jpeg">
 <img src="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/2_homepage.jpeg" />
 </a>
 </td>
 
-<td border="1" width="22%">
-<a href="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/3_homepage_with_option.jpeg">
-<img src="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/3_homepage_with_option.jpeg" />
-</a>
-</td>
-<td width"16%"></td>
+
+<td width"5%"></td>
 
 </tr>
 
@@ -64,7 +73,12 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 
 <tr> 
 
-<td width"16%"></td>
+<td width"5%"></td>
+<td border="1" width="22%">
+<a href="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/3_homepage_with_option.jpeg">
+<img src="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/3_homepage_with_option.jpeg" />
+</a>
+</td>
 <td border="1" width="22%">
 <a href="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/4_add_data.jpeg">
 <img src="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/4_add_data.jpeg" />
@@ -82,7 +96,7 @@ Monitor your blood pressure and heart rate data in a simple, attractive, intuiti
 <img src="https://raw.githubusercontent.com/abusaeed2433/CardiacRecorderDoc/main/GitHub/Images/ss/6_show_data.jpeg" />
 </a>
 </td>
-<td width"16%"></td>
+<td width"5%"></td>
 
 </tr>
 
